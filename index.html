@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>TODO List</h1>
+        <div class="header-stats">
+            <div class="stat-card">
+                <span class="stat-number" id="total-tasks">0</span>
+                <span class="stat-label">Всего задач</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number" id="completed-tasks">0</span>
+                <span class="stat-label">Выполнено</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number" id="pending-tasks">0</span>
+                <span class="stat-label">В процессе</span>
+            </div>
+        </div>
+
+        <button class="button add-btn" onclick="openAddModal()">+ Добавить задачу</button>
+
+        <div id="tasks-container">
+
+        </div>
+    </div>
+
+
+    <div id="add-modal" class="modal">
+        <div class="modal-content">
+            <h2>Add Task</h2>
+            <div class="input-group">
+                <label for="new-title">Title</label>
+                <input type="text" id="new-title" placeholder="______">
+            </div>
+            <div class="input-group">
+                <label for="new-detail">Detail</label>
+                <input type="text" id="new-detail" placeholder="______">
+            </div>
+            <div class="modal-buttons">
+                <button class="button" onclick="addTask()">ADD</button>
+                <button class="button cancel" onclick="closeAddModal()">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="edit-modal" class="modal">
+        <div class="modal-content">
+            <h2>Edit Task</h2>
+            <div class="input-group">
+                <label for="edit-title">Title</label>
+                <input type="text" id="edit-title" placeholder="______">
+            </div>
+            <div class="input-group">
+                <label for="edit-detail">Detail</label>
+                <input type="text" id="edit-detail" placeholder="______">
+            </div>
+            <div class="modal-buttons">
+                <button class="button" onclick="updateTask()">Update</button>
+                <button class="button cancel" onclick="closeEditModal()">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
